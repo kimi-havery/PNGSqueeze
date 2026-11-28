@@ -2,9 +2,9 @@
 
 Entry for the make.fun bounty [Squeeze screenshots into the smallest PNG, 27 November 2026](https://make.fun/bounty/png-squeeze-01-run-20261127).
 
-![bounty](https://make.fun/badge/png-squeeze-01-run-20261127.svg)
-![rank](https://make.fun/badge/png-squeeze-01-run-20261127/kimi-havery/PNGSqueeze/rank.svg)
-![reward](https://make.fun/badge/png-squeeze-01-run-20261127/kimi-havery/PNGSqueeze/reward.svg)
+[![bounty](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127.svg)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/kimi-havery/PNGSqueeze/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/kimi-havery/PNGSqueeze/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
 
 `main.ts` (Node 22, standard library only) rewrites each 1280×720 RGBA
 screenshot losslessly in as few bytes as it can:
